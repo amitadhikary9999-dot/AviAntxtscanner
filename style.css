@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@400;600&display=swap');
+
+.futuristic { font-family: 'Orbitron', sans-serif; }
+.glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.05); }
+
+/* Spatial Result Styling */
+.ocr-word {
+    position: absolute;
+    color: #FFD700;
+    background: rgba(0, 0, 0, 0.5);
+    white-space: nowrap;
+    line-height: 1;
+    font-weight: 600;
+    pointer-events: auto;
+    border-radius: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#crop-modal img { max-width: 100%; display: block; }

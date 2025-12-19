@@ -1,0 +1,12 @@
+{
+  "short_name": "AviAn Pro",
+  "name": "AviAn Text Scanner Pro",
+  "icons": [
+    { "src": "https://cdn-icons-png.flaticon.com/512/1055/1055644.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#FFD700",
+  "background_color": "#020617",
+  "orientation": "portrait"
+}
